@@ -39,7 +39,7 @@ def get_llm(model_name: Optional[str] = None, temperature: float = 0.0):
     
     # 从环境变量读取配置
     model_name = model_name or os.getenv("LLM_MODEL", "deepseek-chat")
-    api_key = os.getenv("LLM_API_KEY","sk-7e70f1dfa5c64a959110c6bea1fe07a7")
+    api_key = os.getenv("LLM_API_KEY","")
     base_url = os.getenv("LLM_BASE_URL","https://api.deepseek.com")
     
     if not api_key:
