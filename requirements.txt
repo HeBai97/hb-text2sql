@@ -1,0 +1,16 @@
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+pandas>=2.0.0
+jieba>=0.42.1
+rank-bm25>=0.2.2
+loguru>=0.7.0
+python-dotenv>=1.0.0
+
+# LangChain 相关依赖
+langchain>=0.1.0
+langchain-openai>=0.0.5
+
+# RAG++ 相关依赖
+numpy>=1.24.0
+faiss-cpu>=1.7.4
+dashscope>=1.17.0

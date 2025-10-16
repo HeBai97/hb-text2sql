@@ -1,0 +1,9 @@
+{
+  "table_names": [
+    "t_customers",
+    "t_order_details"
+  ],
+  "fingerprint": "c46d3c85f5a447f6e1eb0cad838dac6b",
+  "dim": 1024,
+  "model": "text-embedding-v4"
+}
